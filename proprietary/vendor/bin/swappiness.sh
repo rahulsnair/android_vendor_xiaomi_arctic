@@ -2,6 +2,13 @@
 # SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd
 # SPDX-License-Identifier: LicenseRef-Unisoc-General-1.0
 
+for ra in /sys/block/dm-*/queue/read_ahead_kb; do
+        [ -w "$ra" ] || continue
+        if [ "$(cat "$ra")" = "1024" ]; then
+                echo 128 > "$ra"
+        fi
+done
+
 init_value=$(eval "cat /proc/sys/vm/swappiness")
 
 while :
