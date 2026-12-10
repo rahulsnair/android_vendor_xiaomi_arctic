@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--
+     SPDX-FileCopyrightText: 2016-2023 Unisoc (Shanghai) Technologies Co., Ltd
+     SPDX-License-Identifier: LicenseRef-Unisoc-General-1.0
+-->
+<rootnode>
+    <!--Note:modify period_size and period_count affect the latency-->
+    <offload>
+        <a2dp>
+            <mixer channels="2" rate="48000" period_size="960" period_count="4" format="0" stop_threshold="-1" card="sprdphone-sc2730" device="12" FE_device="FE_ST_A2DP_PCM"/>
+            <compress fragment_size="0x5000" fragments="0x08" card="sprdphone-sc2730" device="11" FE_device="FE_ST_A2DP_OFFLOAD"/>
+        </a2dp>
+    </offload>
+</rootnode>

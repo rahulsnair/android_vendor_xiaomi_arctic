@@ -1,0 +1,46 @@
+{
+    "DataLicense": "LicenseRef-Unisoc-General-1.0",
+    "DataCopyright": "2023-2025 Unisoc (Shanghai) Technologies Co., Ltd.",
+    "id": "TargetBoard",
+    "usecase": {
+        "TargetList": [
+            {
+                "name": "CAMERA_EIS_BOARD_PARAM",
+                "value": "arctic",
+                "description": "eis_param",
+                "group": "reprocessing"
+            },
+            {
+                "name": "TARGET_BOARD_CAMERA_MFSR_CAPTURE",
+                "value": "false",
+                "description": "mfsr_capture_enable",
+                "group": "reprocessing"
+            },
+            {
+                "name": "TARGET_BOARD_CAMERA_MOTION_PHONE",
+                "value": "false",
+                "description": "motion_phone_enable",
+                "group": "reprocessing"
+            },
+
+            {
+                "name": "TARGET_BOARD_LMK_CAMERA_POWERHINT",
+                "value": "true",
+                "description": "set_power_hint_high_performance",
+                "group": "reprocessing"
+            },
+            {
+                "name": "TARGET_BOARD_CAMERA_MFNR_VERSION",
+                "value": "6.2",
+                "description": "mfnr_version",
+                "group": "reprocessing"
+            },
+            {
+                "name": "TARGET_BOARD_CAMERA_HDR_VERSION",
+                "value": "2.0",
+                "description": "hdr_version",
+                "group": "reprocessing"
+            }
+        ]
+    }
+}

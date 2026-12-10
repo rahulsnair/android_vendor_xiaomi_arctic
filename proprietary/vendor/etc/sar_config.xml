@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<parameter>
+
+  <project_config name="project_config">
+    <!-- control start service, true is open sar service, false is not open sar service  -->
+    <sar_service_state key="sar_service_state" value="true" />
+
+    <!-- control lock top ant when usb is connect, true means lock ,false means unlock  -->
+    <usb_lock_top_ant key="usb_lock_top_ant" value="false" />
+
+    <!-- 高通、展锐unisoc 平台这里value配置true，mtk自己已经实现了，这里配置false -->
+    <need_wifi_sar key="need_wifi_sar" value="false" />
+    <!-- sensord的数量，正常情况下连个“上sensor，下sensor”，有特殊的上中下-->
+    <sensor_num key="sensor_num" value="2" />
+    <!-- 虚拟sar是否分开上报数据-->
+    <sar_algo_is_separated key="sar_algo_is_separated" value="true" />
+    <!-- 实体sar sensor对应的handle-->
+    <sensor_type_sar key="sensor_type_sar" value="33171015" />
+    <!-- 底部虚拟sar sensor对应的handle-->
+    <sensor_type_sar_algo key="sensor_type_sar_algo" value="33171028" />
+    <!-- 顶部sar sensor对应的handle-->
+    <sensor_type_sar_algo_2 key="sensor_type_sar_algo_2" value="33171059" />
+	<!-- mainState 的默认值,在无 Sensor 或 Sensor 异常时使用;正常时该值由 Sensor 返回 -->
+    <default_sensor_mainstate key="default_sensor_mainstate" value="6" />
+    <!-- dsi 默认值,dsi 和 mainstate 是一一对应关系,每个项目要检查对应关系是否正确 -->
+    <default_dsi key="default_dsi" value="4" />
+	<!-- log全部打开 -->
+    <open_all_log key="open_all_log" value="true" />
+  </project_config>
+
+  <sensor_state name="sensor_state">
+    <!-- sensor state值  sensor返回的状态[0 全远离 2 下接近 上远离 4 下远离 上接近 6 全接近]-->
+    <param key="all_away" value="0"/>
+    <param key="up_away_down_near" value="2"/>
+    <param key="up_near_down_away" value="4"/>
+    <param key="all_near" value="6"/>
+  </sensor_state>
+
+  <dsi_keys name="dsi_keys">
+    <!-- 配合天线，影响dsi的有哪些因素，正常情况下，有两个，听筒状态、sensor值-->
+    <dsi_param value="receiver_state"/>
+    <dsi_param value="sensor_state"/>
+    <!-- <param value="gpio"/> -->
+  </dsi_keys>
+
+  <wifi_sar nanme="wifi_sar">
+     <!-- wifi 的dsi值-->
+     <param receiver_state="false" sensor_state="0" dsi="0"/>
+     <param receiver_state="false" sensor_state="6" dsi="1"/>
+  </wifi_sar>
+
+   <!-- receiver 场景 dsi -->
+   <receiver_params name="receiver_params">
+       <receiver_dsi key="true" value="1"/>
+   </receiver_params>
+
+   <!-- sensor 场景 dsi -->
+   <sensor_params name="sensor_params">
+       <sensor_dsi key="0" value="2"/>
+       <sensor_dsi key="2" value="3"/>
+       <sensor_dsi key="4" value="4"/>
+       <sensor_dsi key="6" value="4"/>
+   </sensor_params>
+
+</parameter>

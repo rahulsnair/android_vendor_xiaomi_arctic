@@ -1,0 +1,30 @@
+service vendor.camera-provider-2-7 /vendor/bin/hw/android.hardware.camera.provider@2.7-service_64
+    interface android.hardware.camera.provider@2.7::ICameraProvider legacy/0
+    interface android.hardware.camera.provider@2.6::ICameraProvider legacy/0
+    interface android.hardware.camera.provider@2.5::ICameraProvider legacy/0
+    interface android.hardware.camera.provider@2.4::ICameraProvider legacy/0
+    class hal
+    user cameraserver
+    group audio camera input drmrpc
+    ioprio rt 4
+    capabilities SYS_NICE
+    task_profiles CameraServiceCapacity MaxPerformance
+
+service region-monitor /vendor/bin/region_monitor.sh
+    class main
+    user root
+    group root
+    oneshot
+    disabled
+
+on property:sys.boot_completed=1 && property:ro.boot.hwc=Global && property:ro.miui.region=*
+    start region-monitor
+
+# on property:ro.miui.region=*
+#     exec -- system system /vendor/bin/region_monitor.sh
+
+on property:vendor.cam.trigger=af_tuning
+	restart vendor.camera-provider-2-7
+
+on property:vendor.cam.trigger=default
+	restart vendor.camera-provider-2-7

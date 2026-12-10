@@ -1,0 +1,17 @@
+service vendor.nfc_hal_service /vendor/bin/hw/android.hardware.nfc-service.nxp
+    class early_hal
+    user nfc
+    group nfc
+    disabled
+
+on post-fs && property:ro.boot.product.hardware.sku=p25aae
+    start vendor.nfc_hal_service
+
+on post-fs && property:ro.boot.product.hardware.sku=p25aae_ss
+    start vendor.nfc_hal_service
+
+on post-fs && property:ro.boot.product.hardware.sku=p25aaep
+    start vendor.nfc_hal_service
+
+on post-fs && property:ro.boot.product.hardware.sku=p25aaep_ss
+    start vendor.nfc_hal_service

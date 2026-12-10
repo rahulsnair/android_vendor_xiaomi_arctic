@@ -1,0 +1,8 @@
+service at_gsm_lockant /vendor/bin/hw/lc_lockant
+    class main
+    user radio
+    group radio
+    disabled
+
+on property:sys.boot_completed=1
+    start at_gsm_lockant

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<parameter>
+  <item name="Config">
+    <!--value = 0x80000 + 7001-->
+    <param key="QCRIL_OEM_HOOK_REQID" value="531290"/>
+    <param key="ConnectorType" value="Type-C"/>
+    <param key="nodelcdname" value="/sys/class/display/panel0/name"/>
+    <param key="Simtray_Path" value="/sys/devices/platform/soc/soc:simtray/status"/> 
+    <param key="qvga_name" value="/sys/devices/virtual/misc/sprd_qvga/qvga_dev_name"/> 
+    <param key="qvga_light" value="/sys/devices/virtual/misc/sprd_qvga/light"/> 
+    <param key="qvga_enable" value="/sys/devices/virtual/misc/sprd_qvga/enable"/>
+    <param key="SupportSarType" value="33171015"/>
+    <param key="SupportFM" value="true"/>
+  </item>
+  <item name="LightSensor">
+    <param key="BackLightFile" value="/sys/class/leds/lcd-backlight/brightness"/>
+    <param key="SupportVirtualLight" value="true"/>
+    <param key="LightCaliPath" value="/mnt/vendor/productinfo/sensor_calibration_data"/>
+    <param key="LightCaliFile" value="cam_als_cali.json"/>
+    <param key="SCREENBRIGHTNESSSETTINGSMAXIMUM" value="4095"/>  
+  </item>
+  <item name="Camera">
+    <param key="TwinCameraType" value="switch"/>
+    <param key="MacraBackCameraId" value="2"/>
+    <param key="isSupportQvga" value="true"/>
+    <param key="isSupportDumpRaw" value="true"/>
+    <param key="qvga_light" value="/sys/devices/virtual/misc/sprd_qvga/light"/>
+    <param key="qvga_name" value="/sys/devices/virtual/misc/sprd_qvga/qvga_dev_name"/>
+    <param key="qvga_enable" value="/sys/devices/virtual/misc/sprd_qvga/enable"/>
+    <param key="SupportFLASHLIGHT" value="true"/>
+  </item>
+  <item name="Charge">
+    <param key="SupportCurrent" value="false"/>
+    <param key="SupportFastCharge" value="false"/>
+    <param key="isSupportIsns" value="false"/>
+    <param key="ChargeType" value="sys/class/power_supply/usb/real_type"/>
+    <param key="SupportAuth" value="false"/>
+    <param key="SupportIsns" value="false"/>
+    <param key="BatteryIdPath" value="sys/class/power_supply/battery/resistance_id"/>
+    <param key="TypecOrientation" value="sys/class/power_supply/usb/typec_cc_orientation"/>
+    <param key="POWER_LEVEL_RMT_MIN" value="51"/>
+    <param key="POWER_LEVEL_RMT_MAX" value="78"/>
+    <param key="POWER_LEVEL_FQC_MIN" value="41"/>
+    <param key="POWER_LEVEL_FQC_MAX" value="80"/>
+    <param key="ISSpportbattery" value="true"/>
+    <param key="IBAT_MIN" value="150000"/>
+    <param key="IBAT_MAX" value="4000000"/>
+    <param key="BatteryInfo" value="true"/>
+    <param key="SupportPDPPS" value="true"/>
+    <param key="SupportPDChargeType" value="USB_PD,USB_DCP"/>
+    <param key="SupportAuthBoardID"  value="1.40.0,1.41.0,1.42.0,1.49.0"/>
+    <param key="Battery" value="/sys/class/power_supply/battery/chip_ok"/>
+  </item>
+  <item name="Config">
+    <param key="ConnectorType" value="Type-C"/>
+    <param key="nodelcdname" value="/sys/class/display/panel0/name"/>
+    <param key="Simtray_Path" value="/sys/devices/platform/soc/soc:simtray/status"/> 
+    <param key="SupportSarType" value="33171015"/>
+    <param key="SupportMEID" value="false"/>
+    <param key="SupportFM" value="true"/>
+    <param key="supportsar" value="true"/>
+    <param key="SupportFLASHLIGHT" value="true"/>
+    <param key="SupportPSNNV" value="NV_LCTSN_SN_I"/>
+    <param key="nodelcdname" value="/sys/class/display/panel0/name"/>
+    <param key="SupportSingleSIM" value="true"/>
+  </item>
+  <item name="SecretCode">
+    <param key="WifiLogVer" value="V2"/>
+  </item>
+  <item name="LED">
+    <param key="hasBacklight" value="true"/>
+    <param key="hasWhiteLED" value="false"/>
+    <param key="hasRedLED" value="false"/>
+    <param key="hasGreenLED" value="false"/>
+    <param key="hasBlueLED" value="false"/>
+    <param key="hasBackTorch" value="true"/>
+    <param key="hasBackTorch2" value="false"/>
+    <param key="hasFrontTorch1" value="false"/>
+    <param key="hasBackTorch1_2" value="false"/>
+    <param key="hasKeyLED" value="false"/>
+    <param key="BackTorchFile1" value="/sys/devices/platform/flashlights_ocp8132/torch_brightness"/>
+  </item>
+  <item name="SAR_SENSOR">
+    <param key="SarFactoryEnable" value="false"/>
+  </item>
+  <item name="SoftVersion">
+    <param key="isShowIFAA_FIDO_Widevine_Keybox" value="false"/>
+    <param key="isShow_Keybox" value="true"/>
+    <param key="isMatchBoard_Tp" value="false"/>
+    <param key="isLockDownPath" value="proc/tp_lockdown_info"/>
+    <param key="memoryType" value="ufs"/>
+    <param key="ufsCid" value="/sys/class/mi_memory/mi_memory_device/ufshcd0/dump_string_desc_serial"/>
+    <param key="ddrVendor" value="/sys/class/mi_memory/mi_memory_device/ddr/ddr_vendor"/>
+    <param key="SupportAuthBoardID"  value="1.40.0,1.41.0,1.42.0,1.49.0"/>
+    <param key="SupportAuth"  value="false"/>
+    <param key="Batterypath"  value="/sys/class/power_supply/battery/manufacturer"/>
+  </item>
+  <item name="SarsensorDiff">
+    <param key="max_low" value="5800"/>
+	  <param key="max_high" value="11800"/>
+	  <param key="C1_max_high" value="11000"/>
+	  <param key="C1_max_low" value="5000"/>
+	  <param key="sub_basecup_max" value="90"/>
+	  <param key="sub_basecup_min" value="60"/>
+	  <param key="main_basecup_max" value="120"/>
+	  <param key="main_basecup_min" value="90"/>
+    <param key="sub_refcap_max" value="90"/>
+    <param key="sub_refcap_min" value="34"/>
+	  <param key="main_refcap_max" value="118"/>
+    <param key="main_refcap_min" value="62"/>
+    <param key="main_near_status_value_comparation" value="1024"/>
+    <param key="main_far_status_value_comparation" value="896"/>
+	  <param key="sub_near_status_value_comparation" value="1024"/>
+    <param key="sub_far_status_value_comparation" value="896"/>
+    <param key="do_calibration_value" value="sensortest -c sarCalibrate"/>
+  </item>
+  <item name="AcceSensor">
+    <param key="acceSensorCal" value="sensortest -c accCalibrate"/>
+    <param key="supportAcceCal" value="true"/>
+    <param key="getAcceCalResult" value="PASS"/>
+  </item>
+  <item name="citBase">
+    <param key="isShowCamCal" value="false"/>
+    <param key="isShowGyroSensorCal" value="false"/>
+    <param key="isSupportSarAuthTool" value="true"/>
+    <param key="isSupportSarSensorTool" value="true"/>
+    <param key="isSupportcustimage" value="false"/>
+  </item>
+  <item name="Battery">
+    <param key="getBatteryId" value="/sys/class/power_supply/battery/battery_id"/>
+  </item>
+  <item name="AutoTest">
+    <param key="camera_param" value="WIDE,FRONT"/>
+    <param key="unsupport_items" value="TEST_BACKSPEAKER,TEST_REARSUBIMAGING,TEST_SEALINGSTATUS,DACA_CAMOTP,TEST_REARSUBCAMERA,TEST_CAMERACALFLAG,TEST_BATCON,TEST_GYRO,DIAG_STABILITY,TEST_LEDLIGHT,TEST_AUTOFOCUS,TEST_FRONTFLASH,TEST_CAMERAHARDWARE,TEST_MODEMHARDWARE,TEST_TOPMIC_TO_EARPIECE,TEST_BACKMIC_TO_EARPIECE,TEST_AUX_MIC_TO_EARPIECE,TEST_TOPSPEAKER,TEST_WIRELESS_CHARGER,TEST_INTEGRATIONSPEAKER,TEST_MAINMIC_TO_SPEAKER,TEST_BACKMIC_TO_SPEAKER,TEST_SIDEUP_TO_SPEAKER,TEST_SIDEUP_TO_SPEAKER,TEST_SIDEUP_TO_SPEAKER,TEST_UWB"/>
+    <param key="suport_camera_fuseid" value="true"/>
+    <param key="camera_fuseid_list" value="w,f"/>
+    <param key="cameraFlashPath" value="sys/devices/platform/flashlights_ocp8132/torch_brightness"/>
+    <param key="isSupportEmmc" value="false"/>
+    <param key="memoryPath" value="sys/devices/platform/soc/soc:ap-apb/20200000.ufs/host0/target0:0:0/0:0:0:0"/>
+    <param key="mainname" value="WIDE"/>
+    <param key="frontname" value="FRONT"/>
+  </item>
+  <item name="SecretCode">
+    <param key="isSupportClearEfs" value="false"/>
+  </item>
+   <item name="NFC">
+    <param key="NFCCommand2" value="pnscr -p sst"/>
+    <param key="nfcoffer2" value="dev/nq-nci"/>
+    <param key="SupportBoardID" value="1.40.0,1.41.0,1.42.0,1.49.0"/>
+  </item>
+  <item name="Audio">
+    <param key="SuportSingleMic" value="true"/>
+  </item>
+</parameter>

@@ -1,0 +1,142 @@
+{
+	"veri": {
+		"vericode": "c28c9e59"
+	},
+	"version": {
+		"version": "1.0.0.2025120801_#24494-2"
+	},
+    "parameters": {
+		"front_parameters": {
+			"front_cap_parameters": {
+				"ABS_KEY_BASIC_EYE_BRIGHTEN": {
+					"default_value": 30,
+					"male_value": 30
+				},
+				"ABS_KEY_BASIC_SKIN_SOFTEN": {
+					"slider_mid":0,
+					"value_mid":0,
+					"value_max":20,
+					"male_ratio":1
+				},
+				"ABS_KEY_BASIC_DE_BLEMISH": {
+					"depend_key": "ABS_KEY_BASIC_SKIN_SOFTEN",
+					"slider_mid":40,
+					"value_mid":80,
+					"value_max":100,
+					"male_ratio":1
+				},
+				"ABS_KEY_BASIC_SKIN_BRIGHTEN": {
+					"slider_mid":0,
+					"value_mid":0,
+					"value_max":70
+				}
+			},
+			"front_pre_parameters": {
+				"ABS_KEY_BASIC_EYE_BRIGHTEN": {
+					"default_value": 30,
+					"male_value": 30
+				},
+				"ABS_KEY_BASIC_SKIN_SOFTEN": {
+					"slider_mid":0,
+					"value_mid":0,
+					"value_max":100,
+					"male_ratio":1
+				}
+			}
+		},
+		"rear_parameters": {
+			"rear_slider_parameters": {
+				"rear_slider_cap_parameters": {
+					"ABS_KEY_BASIC_SKIN_SOFTEN": {
+						"slider_mid":0,
+						"value_mid":0,
+						"value_max":20,
+						"male_ratio":1
+					},
+					"ABS_KEY_BASIC_DE_BLEMISH": {
+						"slider_mid":40,
+						"value_mid":20,
+						"value_max":70,
+						"male_ratio":1
+					}
+				},
+				"rear_slider_pre_parameters": {
+					"ABS_KEY_BASIC_SKIN_SOFTEN": {
+						"slider_mid":0,
+						"value_mid":0,
+						"value_max":100,
+						"male_ratio":1
+					}
+				}
+			},
+			"rear_portrait_parameters": {
+				"rear_portrait_cap_parameters": {
+					"ABS_KEY_BASIC_SKIN_SOFTEN": {
+						"slider_mid":0,
+						"value_mid":0,
+						"value_max":50,
+						"male_ratio":1
+					},
+					"ABS_KEY_BASIC_DE_BLEMISH": {
+						"slider_mid":40,
+						"value_mid":80,
+						"value_max":100,
+						"male_ratio":1
+					},
+					"ABS_KEY_BASIC_EYE_BRIGHTEN": {
+						"default_value":30,
+						"male_value":30
+					},
+					"ABS_KEY_SHAPE_EYE_ENLARGEMENT": {
+						"formula_ratio":1,
+						"male_ratio":1
+					},
+					"ABS_KEY_SHAPE_FACE_SHRINK": {
+						"slider_mid":0,
+						"value_mid":0,
+						"value_max":100,
+						"male_ratio":1
+					}
+				},
+				"rear_portrait_pre_parameters": {
+					"ABS_KEY_BASIC_SKIN_SOFTEN": {
+						"slider_mid":0,
+						"value_mid":0,
+						"value_max":0,
+						"male_ratio":0
+					}
+				}
+			},
+			"rear_recording_slider_parameters": {
+				"rear_recording_slider_cap_parameters": {
+					"ABS_KEY_BASIC_SKIN_SOFTEN": {
+						"slider_mid":0,
+						"value_mid":0,
+						"value_max":40,
+						"male_ratio":1
+					},
+					"ABS_KEY_SHAPE_EYE_ENLARGEMENT": {
+						"slider_mid":0,
+						"value_mid":0,
+						"value_max":100,
+						"male_ratio":1
+					},
+					"ABS_KEY_SHAPE_FACE_SHRINK": {
+						"slider_mid":0,
+						"value_mid":0,
+						"value_max":100,
+						"male_ratio":1
+					}
+				},
+				"rear_recording_slider_pre_parameters": {
+					"ABS_KEY_BASIC_SKIN_SOFTEN": {
+						"slider_mid":0,
+						"value_mid":0,
+						"value_max":100,
+						"male_ratio":1
+					}
+				}
+			}
+		}
+	}
+}

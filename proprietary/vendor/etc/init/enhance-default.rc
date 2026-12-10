@@ -1,0 +1,14 @@
+service vendor.enhance-default /vendor/bin/hw/vendor.sprd.hardware.enhance-service
+    class hal
+    user root
+    group system
+
+on property:persist.vendor.halslp.enabled=0
+    stop lightsensor
+
+on property:persist.vendor.halslp.enabled=1 && property:vendor.hwc.screenup=0
+    stop lightsensor
+
+on property:persist.vendor.halslp.enabled=1 && property:vendor.hwc.screenup=1
+    start lightsensor
+

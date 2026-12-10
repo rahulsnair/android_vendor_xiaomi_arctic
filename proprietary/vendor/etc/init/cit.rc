@@ -1,0 +1,7 @@
+on post-fs-data 
+chmod 666 /sys/devices/virtual/misc/sprd_qvga/enable
+chmod 666 /sys/devices/virtual/misc/sprd_qvga/qvga_dev_name
+chmod 666 /sys/devices/virtual/misc/sprd_qvga/light
+
+on property:persist.sys.halslp.enabled=*
+    setprop persist.vendor.halslp.enabled ${persist.sys.halslp.enabled}
