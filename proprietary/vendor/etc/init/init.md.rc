@@ -983,8 +983,6 @@ on init
     write /proc/sys/unisched/group_ctl/top-app/init_task_load_pct 45
     write /proc/sys/unisched/group_ctl/camera-daemon/boost 10
     write /proc/sys/unisched/group_ctl/camera-daemon/init_task_load_pct 45
-    write /proc/sys/unisched/group_ctl/vip-sched/boost 10
-    write /proc/sys/unisched/group_ctl/vip-sched/init_task_load_pct 45
     write /proc/sys/unisched/sched_spc_threshold 360
 
 on late-init
