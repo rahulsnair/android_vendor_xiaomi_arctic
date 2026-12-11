@@ -267,11 +267,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/arctic/proprietary/vendor/etc/permissions/android.software.verified_boot.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.verified_boot.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/permissions/android.software.vulkan.deqp.level-2022-03-01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.vulkan.deqp.level-2022-03-01.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/permissions/unisoc.camerax.extensions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/unisoc.camerax.extensions.xml \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/power_adpf_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_adpf_config.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/power_info.db:$(TARGET_COPY_OUT_VENDOR)/etc/power_info.db \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/power_resource_file_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_resource_file_info.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/power_resource_id_define.txt:$(TARGET_COPY_OUT_VENDOR)/etc/power_resource_id_define.txt \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/power_scene_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_scene_config.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/power_scene_id_define.txt:$(TARGET_COPY_OUT_VENDOR)/etc/power_scene_id_define.txt \
     vendor/xiaomi/arctic/proprietary/vendor/etc/primary_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/primary_audio_policy_configuration.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
