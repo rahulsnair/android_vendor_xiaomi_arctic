@@ -6512,6 +6512,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_soundfx_libmisoundfx_hidl_so
 
 PRODUCT_PACKAGES += \
+    AospBtOverlay \
     AospWifiOverlay_Marlin3 \
     FrameworksPowerProfile6000 \
     FrameworksPowerProfile6300 \
@@ -6534,8 +6535,7 @@ PRODUCT_PACKAGES += \
     unisoc_overlay_power_cpuT606 \
     unisoc_overlay_power_cpuT616 \
     unisoc_overlay_power_cpuUMS9230W \
-    unisoc_overlay_power_qogirl6 \
-    AospBtOverlay
+    unisoc_overlay_power_qogirl6
 
 PRODUCT_COPY_FILES += \
     vendor/xiaomi/arctic/proprietary/odm/etc/NOTICE_GPL.html.gz:$(TARGET_COPY_OUT_ODM)/etc/NOTICE_GPL.html.gz \

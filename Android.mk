@@ -7,6 +7,16 @@ LOCAL_PATH := $(call my-dir)
 ifeq ($(TARGET_DEVICE),arctic)
 
 include $(CLEAR_VARS)
+LOCAL_MODULE := AospBtOverlay
+LOCAL_MODULE_OWNER := xiaomi
+LOCAL_MODULE_TAGS := optional
+LOCAL_MODULE_CLASS := ETC
+LOCAL_SRC_FILES := proprietary/vendor/overlay/AospBtOverlay/AospBtOverlay.apk
+LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/overlay/AospBtOverlay
+LOCAL_MODULE_STEM := AospBtOverlay.apk
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
 LOCAL_MODULE := AospWifiOverlay_Marlin3
 LOCAL_MODULE_OWNER := xiaomi
 LOCAL_MODULE_TAGS := optional
@@ -234,16 +244,6 @@ LOCAL_MODULE_CLASS := ETC
 LOCAL_SRC_FILES := proprietary/vendor/overlay/unisoc_overlay_power_qogirl6.apk
 LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/overlay
 LOCAL_MODULE_STEM := unisoc_overlay_power_qogirl6.apk
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := AospBtOverlay
-LOCAL_MODULE_OWNER := xiaomi
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_CLASS := ETC
-LOCAL_SRC_FILES := proprietary/vendor/overlay/AospBtOverlay/AospBtOverlay.apk
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/overlay/AospBtOverlay
-LOCAL_MODULE_STEM := AospBtOverlay.apk
 include $(BUILD_PREBUILT)
 
 endif
