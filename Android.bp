@@ -22207,14 +22207,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-sh_binary {
-    name: "swappiness",
-    owner: "xiaomi",
-    src: "proprietary/vendor/bin/swappiness.sh",
-    filename: "swappiness.sh",
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "systemDebuggerd",
     owner: "xiaomi",

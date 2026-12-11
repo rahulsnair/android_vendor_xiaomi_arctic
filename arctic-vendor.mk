@@ -110,9 +110,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/arctic/proprietary/vendor/etc/enhance/flash.xml:$(TARGET_COPY_OUT_VENDOR)/etc/enhance/flash.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/enhance/game_sdr2hdr.xml:$(TARGET_COPY_OUT_VENDOR)/etc/enhance/game_sdr2hdr.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/enhance/gamma.xml:$(TARGET_COPY_OUT_VENDOR)/etc/enhance/gamma.xml \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/fstab.cali:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.cali \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/fstab.charge_mode:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.charge_mode \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/fstab.enableswap:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.enableswap \
     vendor/xiaomi/arctic/proprietary/vendor/etc/gps_debug.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps_debug.conf \
     vendor/xiaomi/arctic/proprietary/vendor/etc/gralloc/gralloc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/gralloc.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/icap/control/IcapSwitchs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/icap/control/IcapSwitchs.xml \
@@ -134,7 +131,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/android.hardware.wifi.hostapd-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi.hostapd-service.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/android.hardware.wifi.supplicant-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi.supplicant-service.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/android.hardware.wifi@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi@1.0-service.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/charge.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/charge.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/charged.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/charged.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/cit.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cit.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/citin.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/citin.rc \
@@ -148,20 +144,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/ffu.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ffu.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/fingerprint-default1.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fingerprint-default1.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/hdcp-default-lazy.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hdcp-default-lazy.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/hw/init.arctic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.arctic.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/hw/init.arctic.usb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.arctic.usb.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/hw/init.cali.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.cali.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/hw/init.ram.gms.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.ram.gms.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/hw/init.ram.native.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.ram.native.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/hw/init.ram.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.ram.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/hw/init.socmodel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.socmodel.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/hw/init.storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.storage.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/hw/init.zramwb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.zramwb.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/init.grf.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.grf.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/init.md.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.md.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/init.mi_thermald.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.mi_thermald.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/init.mivendor_ums9230_global.nfc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.mivendor_ums9230_global.nfc.rc \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/init/init.vendor.ins.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.ins.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/lc_lockant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lc_lockant.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/lights.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lights.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/init/memtrack.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memtrack.rc \
@@ -328,7 +312,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/arctic/proprietary/vendor/etc/thermal-map.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-map.conf \
     vendor/xiaomi/arctic/proprietary/vendor/etc/thermal-region-map.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-region-map.conf \
     vendor/xiaomi/arctic/proprietary/vendor/etc/thermald-devices.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermald-devices.conf \
-    vendor/xiaomi/arctic/proprietary/vendor/etc/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/ueventd.rc \
     vendor/xiaomi/arctic/proprietary/vendor/etc/usb_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usb_audio_policy_configuration.xml \
     vendor/xiaomi/arctic/proprietary/vendor/etc/wcn_chr.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wcn_chr.ini \
     vendor/xiaomi/arctic/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
@@ -6488,7 +6471,6 @@ PRODUCT_PACKAGES += \
     speedrestrictor \
     sprdstorageproxyd \
     srtd \
-    swappiness \
     systemDebuggerd \
     tee_rpc \
     tsupplicant \
@@ -6730,7 +6712,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/arctic/proprietary/odm/etc/camera/profiles/cameraSettingProfiles.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/profiles/cameraSettingProfiles.xml \
     vendor/xiaomi/arctic/proprietary/odm/etc/device_info_qr_config.yml:$(TARGET_COPY_OUT_ODM)/etc/device_info_qr_config.yml \
     vendor/xiaomi/arctic/proprietary/odm/etc/init/android.hardware.weaver.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.weaver.rc \
-    vendor/xiaomi/arctic/proprietary/odm/etc/init/init.md.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.md.rc \
     vendor/xiaomi/arctic/proprietary/odm/etc/init/mrm.rc:$(TARGET_COPY_OUT_ODM)/etc/init/mrm.rc \
     vendor/xiaomi/arctic/proprietary/odm/etc/init/vendor.xiaomi.hardware.mlipay-trustyservice.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.mlipay-trustyservice.rc \
     vendor/xiaomi/arctic/proprietary/odm/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc \
